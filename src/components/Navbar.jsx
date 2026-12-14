@@ -18,7 +18,7 @@ export default function Navbar({
           </div>
           <div>
             <span className="font-editorial text-2xl font-bold tracking-tight text-[#FCFBF4] block leading-none">
-              VanshCraft
+              Sokher Karigor
             </span>
             <span className="text-[10px] uppercase tracking-[0.24em] text-[#EAB308] font-semibold">
               Bamboo Atelier

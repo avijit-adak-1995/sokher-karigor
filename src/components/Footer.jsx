@@ -11,7 +11,7 @@ export default function Footer() {
             <div className="flex items-center gap-2.5">
               <Sprout className="w-6 h-6 text-[#EAB308]" />
               <span className="font-editorial text-2xl font-bold text-white">
-                VanshCraft Bamboo Atelier
+                Sokher Karigor Bamboo Atelier
               </span>
             </div>
             <p className="text-xs sm:text-sm text-[#FCFBF4]/65 max-w-md leading-relaxed">
@@ -40,7 +40,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#EAB308] shrink-0" />
-                <span>studio@vanshcraft.in</span>
+                <span>studio@Sokher Karigor.in</span>
               </li>
               <li>
                 <a
@@ -58,7 +58,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#FCFBF4]/50">
-          <p>© {new Date().getFullYear()} VanshCraft Bamboo Atelier. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Sokher Karigor Bamboo Atelier. All rights reserved.</p>
           <p>Handcrafted with Pride in India • Book Directly via WhatsApp</p>
         </div>
       </div>

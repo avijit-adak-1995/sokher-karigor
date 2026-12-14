@@ -1,12 +1,12 @@
 export const WHATSAPP_CONFIG = {
-  displayNumber: '+91 98300 41290',
-  rawNumber: '919830041290',
+  displayNumber: '+91 7980569836',
+  rawNumber: '91 7980569836',
 };
 
 export function buildWhatsAppUrl(product) {
   const text = product
-    ? `Namaskar VanshCraft Team! I would like to book / enquire about "${product.name}" (₹${product.price.toLocaleString('en-IN')}). Please share availability and booking details.`
-    : 'Namaskar VanshCraft Team! I would like to enquire about your handcrafted bamboo products.';
+    ? `Namaskar Sokher Karigor Team! I would like to book / enquire about "${product.name}" (₹${product.price.toLocaleString('en-IN')}). Please share availability and booking details.`
+    : 'Namaskar Sokher Karigor Team! I would like to enquire about your handcrafted bamboo products.';
   return `https://wa.me/${WHATSAPP_CONFIG.rawNumber}?text=${encodeURIComponent(text)}`;
 }
 
@@ -25,7 +25,7 @@ export const TEAM_MEMBERS = [
     role: 'Artisan Cluster & Weaving Coordinator',
     specialty: 'Handwoven Kandils & Women Craft Collectives',
     bio: 'Works closely with rural weaving artisans across West Bengal and Assam to coordinate festive lantern editions and fair-wage studio production.',
-    initials: 'SM',
+    initials: 'AA',
   },
   {
     id: 'member-3',
@@ -33,7 +33,7 @@ export const TEAM_MEMBERS = [
     role: 'Custom Orders & Client Relations Lead',
     specialty: 'WhatsApp Bookings, Corporate Hampers & Packaging',
     bio: 'Handles direct customer bookings on WhatsApp, custom engraving requests, and 100% plastic-free nationwide dispatch.',
-    initials: 'RC',
+    initials: 'SG',
   },
 ];
 

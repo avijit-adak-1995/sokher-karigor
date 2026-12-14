@@ -13,7 +13,7 @@ export default function TeamSection() {
             Meet Our Studio Team
           </span>
           <h2 className="font-editorial text-3xl sm:text-5xl font-bold text-[#132A1E]">
-            The Hands & Minds Behind VanshCraft
+            The Hands & Minds Behind Sokher Karigor
           </h2>
           <p className="text-xs sm:text-sm text-[#132A1E]/70 leading-relaxed">
             Our 3-member core studio team works directly with rural bamboo artisans and
